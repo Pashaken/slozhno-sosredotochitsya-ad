@@ -1,3 +1,11 @@
+.page {
+  background-image: var(--bg-image);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
 .title-decor {
   color: var(--title-decor-text);
   background-color: var(--accent-color);
@@ -37,10 +45,6 @@
 .header {
   grid-template-rows: 1fr min-content 1fr;
   align-items: center;
-  background-image: var(--bg-image);
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
 }
 
 .header__decor {
